@@ -59,6 +59,13 @@ make clean
 make
 ```
 
+or
+
+```bash
+g++ -std=c++17 -Iinclude src/*.cpp -o esms
+./esms
+```
+
 ### Using CMake
 
 ```bash
